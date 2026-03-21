@@ -1,0 +1,17 @@
+{
+  "name": "Eric Kholod",
+  "short_name": "Eric Kholod",
+  "description": "Software Engineering Portfolio",
+  "icons": [
+    {
+      "src": "/assets/img/favicons/favicon.svg?v=2",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/index.html",
+  "theme_color": "#f7f7f7",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

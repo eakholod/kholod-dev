@@ -17,23 +17,10 @@ I work across product thinking, software engineering, and delivery. I like proje
 - Collaborating across product, design, and engineering teams
 - Turning rough ideas into clear, shippable solutions
 
-## Highlights
-
-### Recent Work
-
-Led cross-functional work on platform improvements, internal tooling, and product features that helped teams move faster and reduced manual effort.
-
-### Projects
-
-Built side projects focused on automation, web development, and practical problem solving. I enjoy experimenting, learning quickly, and shipping simple useful things.
-
-### Approach
-
-I care about clarity, maintainability, and momentum. My favorite projects are the ones where good communication matters just as much as good code.
 
 ## Right Now
 
-At the moment, I’m focused on growing as an engineer, building a stronger portfolio, and creating thoughtful work that is both technically solid and genuinely useful.
+At the moment, I’m focused on growing as an engineer, building a stronger portfolio, and creating thoughtful work that is both technically solid and genuinely useful, while working in construction.
 
 ## Explore
 

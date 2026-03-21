@@ -8,11 +8,11 @@ order: 3
 **Personal Project**  
 *November 2022 - December 2022*
 
-I built a task management application with React and TypeScript focused on creating a clean, responsive experience for adding, completing, and removing tasks. The project gave me a chance to work more deeply with state management patterns and testing, while practicing how to structure frontend code so it stays easy to maintain as features grow.
+Built a simple to-do list application that lets users add, complete, and remove tasks. The focus was on creating a clean and responsive interface while keeping the experience straightforward and easy to use. I used state management to keep tasks organized and predictable as they update. I also added basic tests to make sure core functionality worked as expected.
 
 ## <a href="http://realcraftcoffee.com/" target="_blank" rel="noopener noreferrer">Realcraftcoffee.com</a>
 
 **Personal Project**  
 *November 2022 - December 2022*
 
-I created a local coffee shop directory designed to highlight businesses, specialties, and unique offerings in a more engaging way than a simple list. This project was especially focused on UI and visual design, with attention to layout, styling, and overall presentation, and it was deployed with Netlify so it could be easily shared and accessed online.
+Built a small directory featuring local specialty coffee shops that I enjoy, highlighting what makes each one stand out. I focused heavily on the design—keeping the layout clean, using strong visuals, and making it easy to explore. The goal was to create something that feels simple, polished, and enjoyable to browse. This project helped me sharpen my UI/UX instincts and attention to detail.

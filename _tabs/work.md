@@ -8,25 +8,25 @@ order: 2
 **CAD Detailer**  
 *January 2025 - Present*
 
-At Lawson Mechanical Contractors, I work in a deadline-driven construction environment where consistency, organization, and follow-through matter every day. The role has strengthened my ability to manage detailed technical work, stay reliable under pressure, and contribute in a fast-moving team setting while continuing to grow toward frontend engineering opportunities.
+Worked in an office-based construction environment supporting project workflows and helping keep things on track. It’s a fast-paced setting where consistency and reliability matter, and I’ve focused on meeting deadlines and being someone the team can depend on. At the same time, I’m continuing to grow my skills and transition into frontend development.
 
 ## <a href="http://peterbalzhik.com/" target="_blank" rel="noopener noreferrer">Peterbalzhik.com</a>
 
 **Frontend Engineer, Freelance**  
 *September 2023 - November 2024*
 
-I built and improved a full-stack music catalog platform for a professional composer, creating both customer-facing and admin experiences with React, Next.js, and Firebase. My work focused on performance, usability, and maintainability, including improving discovery and checkout flows, structuring the data layer, and delivering a polished experience that supported real users and online sales.
+Built a platform for a composer to showcase and sell their music online. Users can browse compositions, listen to short previews, and view sample pages before deciding to purchase. I focused on making the experience feel smooth and intuitive from discovery to checkout. On the backend, I also created an admin system so the composer can upload and manage content without needing a developer.
 
 ## <a href="http://busybucket.io/" target="_blank" rel="noopener noreferrer">BusyBucket.io</a>
 
 **Frontend Engineer Intern**  
 *November 2022 - March 2023*
 
-At BusyBucket, I worked on a production React application in a startup environment where priorities moved quickly and collaboration was essential. I helped improve the frontend by introducing stronger state management patterns, contributing to a migration toward TypeScript, and debugging interface issues alongside backend and QA teammates.
+Worked on a business management platform that helps small businesses handle things like scheduling, invoicing, inventory, and sales in one place. My main focus was on the frontend—fixing bugs, improving stability, and making sure different parts of the app worked consistently. I also helped improve how the application managed state and overall code structure. It was a fast-moving startup environment, so I got used to adapting quickly and working closely with a team.
 
 ## <a href="http://daryatolok.com/" target="_blank" rel="noopener noreferrer">Daryatolok.com</a>
 
 **Web Developer, Freelance**  
 *August 2022 - February 2023*
 
-I designed and developed a responsive portfolio website for a violin instructor, with a focus on clear presentation, approachable design, and lead generation. The project included building a lightweight front end, creating a contact flow for prospective clients, and improving site performance so the experience stayed simple and effective across devices.
+Built a simple portfolio website for a violin instructor to help her promote her services and connect with potential students. The goal was to give her a clean, professional online presence where people could quickly understand what she offers. I added a contact form so visitors can easily reach out, which helps turn interest into actual inquiries. This was my first freelance project, where I worked directly with a client from start to finish.

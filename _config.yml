@@ -16,7 +16,7 @@ timezone: America/Los_Angeles
 
 title: Eric Kholod # the main title
 
-tagline: Software Engineering | Front End Focus | Sacramento # it will display as the subtitle
+tagline: Software Engineering | Front End Focus | Sacramento, CA # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Eric's Software Engineering Portfolio
@@ -102,7 +102,7 @@ theme_mode: dark
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: /assets/lib/Untitled-1.png
+avatar: assets\img\favicons\Untitled-1.png
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
